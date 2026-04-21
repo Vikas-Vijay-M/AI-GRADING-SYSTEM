@@ -1,0 +1,607 @@
+[
+    {
+        "head": "Chemical Reactions and Equations",
+        "type": "has part",
+        "tail": "Chapter 1"
+    },
+    {
+        "head": "Chapter 1",
+        "type": "part of",
+        "tail": "Chemical Reactions and Equations"
+    },
+    {
+        "head": "Facts are not science",
+        "type": "opposite of",
+        "tail": "literature"
+    },
+    {
+        "head": "literature",
+        "type": "opposite of",
+        "tail": "Facts are not science"
+    },
+    {
+        "head": "daily life",
+        "type": "subclass of",
+        "tail": "situations"
+    },
+    {
+        "head": "fermented",
+        "type": "subclass of",
+        "tail": "Food"
+    },
+    {
+        "head": "chemical reaction",
+        "type": "has effect",
+        "tail": "chemical change"
+    },
+    {
+        "head": "burns",
+        "type": "subclass of",
+        "tail": "chemical reaction"
+    },
+    {
+        "head": "Magnesium oxide",
+        "type": "has part",
+        "tail": "Magnesium"
+    },
+    {
+        "head": "Mg",
+        "type": "has part",
+        "tail": "O"
+    },
+    {
+        "head": "O",
+        "type": "has part",
+        "tail": "Mg"
+    },
+    {
+        "head": "reactant",
+        "type": "opposite of",
+        "tail": "products"
+    },
+    {
+        "head": "products",
+        "type": "opposite of",
+        "tail": "reactant"
+    },
+    {
+        "head": "atoms",
+        "type": "has part",
+        "tail": "element"
+    },
+    {
+        "head": "element",
+        "type": "part of",
+        "tail": "atoms"
+    },
+    {
+        "head": "Balancing Fe + H\u2082O",
+        "type": "has part",
+        "tail": "Fe"
+    },
+    {
+        "head": "Balancing Fe + H\u2082O",
+        "type": "has part",
+        "tail": "H\u2083O\u2084 + H\u2082"
+    },
+    {
+        "head": "Fe",
+        "type": "part of",
+        "tail": "Balancing Fe + H\u2082O"
+    },
+    {
+        "head": "H\u2083O\u2084 + H\u2082",
+        "type": "part of",
+        "tail": "Balancing Fe + H\u2082O"
+    },
+    {
+        "head": "Step I",
+        "type": "subclass of",
+        "tail": "Draw"
+    },
+    {
+        "head": "atoms",
+        "type": "has part",
+        "tail": "number"
+    },
+    {
+        "head": "Atoms in Products",
+        "type": "has parts of the class",
+        "tail": "Element"
+    },
+    {
+        "head": "Atoms in Products",
+        "type": "has parts of the class",
+        "tail": "Atoms in Reactants"
+    },
+    {
+        "head": "Atoms in Products",
+        "type": "has parts of the class",
+        "tail": "Atoms in Products"
+    },
+    {
+        "head": "H\u2082O",
+        "type": "has part",
+        "tail": "oxygen"
+    },
+    {
+        "head": "LHS",
+        "type": "followed by",
+        "tail": "RHS"
+    },
+    {
+        "head": "RHS",
+        "type": "followed by",
+        "tail": "LHS"
+    },
+    {
+        "head": "LHS",
+        "type": "follows",
+        "tail": "RHS"
+    },
+    {
+        "head": "Verify",
+        "type": "uses",
+        "tail": "atom count"
+    },
+    {
+        "head": "atom count",
+        "type": "used by",
+        "tail": "Verify"
+    },
+    {
+        "head": "water",
+        "type": "instance of",
+        "tail": "aqueous"
+    },
+    {
+        "head": "Fe(s)",
+        "type": "has part",
+        "tail": "O(g)"
+    },
+    {
+        "head": "O(g)",
+        "type": "has part",
+        "tail": "Fe(s)"
+    },
+    {
+        "head": "temperature",
+        "type": "subclass of",
+        "tail": "Reaction conditions"
+    },
+    {
+        "head": "pressure",
+        "type": "subclass of",
+        "tail": "Reaction conditions"
+    },
+    {
+        "head": "catalyst",
+        "type": "subclass of",
+        "tail": "Reaction conditions"
+    },
+    {
+        "head": "combination reaction",
+        "type": "subclass of",
+        "tail": "reaction"
+    },
+    {
+        "head": "Quick lime",
+        "type": "has part",
+        "tail": "Slaked lime"
+    },
+    {
+        "head": "Slaked lime",
+        "type": "part of",
+        "tail": "Quick lime"
+    },
+    {
+        "head": "CO\u2082(g)",
+        "type": "has part",
+        "tail": "O\u2082(g)"
+    },
+    {
+        "head": "2H\u2082(g)",
+        "type": "has part",
+        "tail": "O\u2082(g)"
+    },
+    {
+        "head": "2H\u2082(g)",
+        "type": "has part",
+        "tail": "2H\u2082O(l)"
+    },
+    {
+        "head": "O\u2082(g)",
+        "type": "has part",
+        "tail": "2H\u2082O(l)"
+    },
+    {
+        "head": "2H\u2082O(l)",
+        "type": "has part",
+        "tail": "O\u2082(g)"
+    },
+    {
+        "head": "Exothermic reaction",
+        "type": "subclass of",
+        "tail": "reaction"
+    },
+    {
+        "head": "calcium carbonate",
+        "type": "has part",
+        "tail": "CO\u2082"
+    },
+    {
+        "head": "decomposition reaction",
+        "type": "opposite of",
+        "tail": "combination reaction"
+    },
+    {
+        "head": "combination reaction",
+        "type": "opposite of",
+        "tail": "decomposition reaction"
+    },
+    {
+        "head": "Ferric oxide",
+        "type": "has part",
+        "tail": "Fe"
+    },
+    {
+        "head": "CO\u2082(g)",
+        "type": "has part",
+        "tail": "CO"
+    },
+    {
+        "head": "2Pb(NO\u2083)\u2082(s)",
+        "type": "has part",
+        "tail": "2PbO(s) + 4NO\u2082(g) + O\u2082(g)"
+    },
+    {
+        "head": "2PbO(s) + 4NO\u2082(g) + O\u2082(g)",
+        "type": "has part",
+        "tail": "2Pb(NO\u2083)\u2082(s)"
+    },
+    {
+        "head": "photolysis",
+        "type": "subclass of",
+        "tail": "Decomposition by light"
+    },
+    {
+        "head": "Ag",
+        "type": "has part",
+        "tail": "Br"
+    },
+    {
+        "head": "black and white",
+        "type": "subclass of",
+        "tail": "photography"
+    },
+    {
+        "head": "electricity",
+        "type": "has part",
+        "tail": "Electricity"
+    },
+    {
+        "head": "Electricity",
+        "type": "part of",
+        "tail": "electricity"
+    },
+    {
+        "head": "Endothermic reaction",
+        "type": "subclass of",
+        "tail": "reaction"
+    },
+    {
+        "head": "displacement reaction",
+        "type": "subclass of",
+        "tail": "reaction"
+    },
+    {
+        "head": "Copper sulphate",
+        "type": "has part",
+        "tail": "Fe(s)"
+    },
+    {
+        "head": "Copper sulphate",
+        "type": "has part",
+        "tail": "Cu(s)"
+    },
+    {
+        "head": "Zn(s)",
+        "type": "has part",
+        "tail": "Cu(s)"
+    },
+    {
+        "head": "Cu(s)",
+        "type": "part of",
+        "tail": "Zn(s)"
+    },
+    {
+        "head": "Cu",
+        "type": "has part",
+        "tail": "CuCl"
+    },
+    {
+        "head": "Zinc",
+        "type": "different from",
+        "tail": "copper"
+    },
+    {
+        "head": "lead",
+        "type": "different from",
+        "tail": "copper"
+    },
+    {
+        "head": "copper",
+        "type": "different from",
+        "tail": "Zinc"
+    },
+    {
+        "head": "copper",
+        "type": "different from",
+        "tail": "lead"
+    },
+    {
+        "head": "precipitation reaction",
+        "type": "product or material produced",
+        "tail": "precipitation"
+    },
+    {
+        "head": "Sodium sulphate",
+        "type": "has part",
+        "tail": "Barium chloride"
+    },
+    {
+        "head": "Barium chloride",
+        "type": "part of",
+        "tail": "Sodium sulphate"
+    },
+    {
+        "head": "Barium chloride",
+        "type": "part of",
+        "tail": "Sodium chloride"
+    },
+    {
+        "head": "Sodium chloride",
+        "type": "has part",
+        "tail": "Barium chloride"
+    },
+    {
+        "head": "BaSO\u2084",
+        "type": "has part",
+        "tail": "Ba"
+    },
+    {
+        "head": "oxidised",
+        "type": "subclass of",
+        "tail": "reaction"
+    },
+    {
+        "head": "reduced",
+        "type": "subclass of",
+        "tail": "reaction"
+    },
+    {
+        "head": "Cu",
+        "type": "has part",
+        "tail": "O"
+    },
+    {
+        "head": "O",
+        "type": "has part",
+        "tail": "Cu"
+    },
+    {
+        "head": "reduced",
+        "type": "followed by",
+        "tail": "oxidised"
+    },
+    {
+        "head": "oxidised",
+        "type": "follows",
+        "tail": "reduced"
+    },
+    {
+        "head": "oxidised",
+        "type": "opposite of",
+        "tail": "reduced"
+    },
+    {
+        "head": "reduced",
+        "type": "opposite of",
+        "tail": "oxidised"
+    },
+    {
+        "head": "Effects of Oxidation Reactions in Everyday Life",
+        "type": "part of",
+        "tail": "1.3"
+    },
+    {
+        "head": "corrosion",
+        "type": "subclass of",
+        "tail": "corrode"
+    },
+    {
+        "head": "Iron",
+        "type": "has part",
+        "tail": "Fe"
+    },
+    {
+        "head": "Iron",
+        "type": "has part",
+        "tail": "O"
+    },
+    {
+        "head": "rust",
+        "type": "has part",
+        "tail": "Fe"
+    },
+    {
+        "head": "rust",
+        "type": "has part",
+        "tail": "O"
+    },
+    {
+        "head": "Fe",
+        "type": "part of",
+        "tail": "Iron"
+    },
+    {
+        "head": "O",
+        "type": "has part",
+        "tail": "Iron"
+    },
+    {
+        "head": "Corrosion",
+        "type": "has effect",
+        "tail": "damage to metal structures"
+    },
+    {
+        "head": "damage to metal structures",
+        "type": "has cause",
+        "tail": "Corrosion"
+    },
+    {
+        "head": "rancidity",
+        "type": "facet of",
+        "tail": "rancid"
+    },
+    {
+        "head": "ioxidant",
+        "type": "has effect",
+        "tail": "oxidation"
+    },
+    {
+        "head": "oxidation",
+        "type": "has cause",
+        "tail": "antioxidant"
+    },
+    {
+        "head": "Exothermic",
+        "type": "has effect",
+        "tail": "Heat"
+    },
+    {
+        "head": "Burning",
+        "type": "has effect",
+        "tail": "Heat"
+    },
+    {
+        "head": "Carbon dioxide",
+        "type": "has parts of the class",
+        "tail": "Carbon"
+    },
+    {
+        "head": "double displacement reaction",
+        "type": "subclass of",
+        "tail": "decomposition reaction"
+    },
+    {
+        "head": "iron chloride",
+        "type": "has part",
+        "tail": "Hydrogen gas"
+    },
+    {
+        "head": "balanced chemical equation",
+        "type": "subclass of",
+        "tail": "chemical equation"
+    },
+    {
+        "head": "ammonia",
+        "type": "has part",
+        "tail": "Hydrogen"
+    },
+    {
+        "head": "ammonia",
+        "type": "has part",
+        "tail": "nitrogen"
+    },
+    {
+        "head": "H\u2082O",
+        "type": "has part",
+        "tail": "H\u2082O"
+    },
+    {
+        "head": "CO\u2082",
+        "type": "has part",
+        "tail": "H\u2082O"
+    },
+    {
+        "head": "H\u2082O",
+        "type": "part of",
+        "tail": "CO\u2082"
+    },
+    {
+        "head": "precipitation",
+        "type": "subclass of",
+        "tail": "reaction"
+    },
+    {
+        "head": "endothermic",
+        "type": "subclass of",
+        "tail": "exothermic"
+    },
+    {
+        "head": "respiration",
+        "type": "subclass of",
+        "tail": "exothermic reaction"
+    },
+    {
+        "head": "heat",
+        "type": "subclass of",
+        "tail": "energy"
+    },
+    {
+        "head": "electricity",
+        "type": "subclass of",
+        "tail": "energy"
+    },
+    {
+        "head": "double displacement",
+        "type": "subclass of",
+        "tail": "displacement"
+    },
+    {
+        "head": "silver nitrate",
+        "type": "has part",
+        "tail": "silver"
+    },
+    {
+        "head": "oxidation",
+        "type": "has cause",
+        "tail": "oxygen"
+    },
+    {
+        "head": "reduction",
+        "type": "has part",
+        "tail": "oxygen"
+    },
+    {
+        "head": "Copper oxide",
+        "type": "has part",
+        "tail": "Copper"
+    },
+    {
+        "head": "paint",
+        "type": "has part",
+        "tail": "iron"
+    },
+    {
+        "head": "oil",
+        "type": "has part",
+        "tail": "fat"
+    },
+    {
+        "head": "corrosion",
+        "type": "has effect",
+        "tail": "rancidity"
+    },
+    {
+        "head": "NCERT Science",
+        "type": "has part",
+        "tail": "Class 10"
+    },
+    {
+        "head": "Class 10",
+        "type": "part of",
+        "tail": "NCERT Science"
+    }
+]

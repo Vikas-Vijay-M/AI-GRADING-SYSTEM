@@ -7,4 +7,9 @@ tiktoken
 langchain-community 
 langchain-openai
 python-multipart 
-docling
+marker-pdf[full]
+pymupdf
+certifi
+transformers 
+torch 
+sentencepiece

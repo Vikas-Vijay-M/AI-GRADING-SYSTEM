@@ -1,70 +1,103 @@
 from fastapi import FastAPI, UploadFile, File
 from fastapi.responses import JSONResponse
-import os
-import uuid
-import shutil
-import tempfile
+import os, uuid, gc, certifi
 
+from PyPDF2 import PdfReader, PdfWriter
 from docling.document_converter import DocumentConverter
+
+os.environ['SSL_CERT_FILE'] = certifi.where()
 
 app = FastAPI()
 
-@app.post("/upload-pdf-docling/")
+BASE_DIR = os.path.join(os.getcwd(), "temp")
+os.makedirs(BASE_DIR, exist_ok=True)
+
+CHUNK_SIZE = 3   # 🔥 VERY IMPORTANT
+
+
+# -------------------------------
+# Split PDF
+# -------------------------------
+def split_pdf(pdf_path, output_dir, chunk_size):
+    reader = PdfReader(pdf_path)
+    total = len(reader.pages)
+
+    paths = []
+
+    for i in range(0, total, chunk_size):
+        writer = PdfWriter()
+
+        for j in range(i, min(i + chunk_size, total)):
+            writer.add_page(reader.pages[j])
+
+        path = os.path.join(output_dir, f"chunk_{i}.pdf")
+
+        with open(path, "wb") as f:
+            writer.write(f)
+
+        paths.append(path)
+
+    return paths
+
+
+# -------------------------------
+# Process chunk safely
+# -------------------------------
+def process_chunk(chunk_path):
+    try:
+        converter = DocumentConverter()
+
+        result = converter.convert(chunk_path)
+        md = result.document.export_to_markdown()
+
+        # 🔥 FREE MEMORY
+        del converter
+        del result
+        gc.collect()
+
+        return md
+
+    except Exception as e:
+        print(f"FAILED chunk: {chunk_path} -> {e}")
+        return ""
+
+
+# -------------------------------
+# API
+# -------------------------------
+@app.post("/process-pdf/")
 async def process_pdf(file: UploadFile = File(...)):
     try:
-        # Create unique temp directory
-        base_temp_dir = tempfile.gettempdir()
         job_id = str(uuid.uuid4())
-        job_dir = os.path.join(base_temp_dir, job_id)
-
+        job_dir = os.path.join(BASE_DIR, job_id)
         os.makedirs(job_dir, exist_ok=True)
 
-        # Subfolders
-        tables_dir = os.path.join(job_dir, "tables")
-        images_dir = os.path.join(job_dir, "images")
-
-        os.makedirs(tables_dir, exist_ok=True)
-        os.makedirs(images_dir, exist_ok=True)
-
-        # Save uploaded PDF
-        pdf_path = os.path.join(job_dir, "original.pdf")
+        pdf_path = os.path.join(job_dir, "input.pdf")
         with open(pdf_path, "wb") as f:
             f.write(await file.read())
 
-        # 🔹 DOCILING CONVERSION
-        converter = DocumentConverter(enable_ocr=False)
-        result = converter.convert(pdf_path)
+        chunks = split_pdf(pdf_path, job_dir, CHUNK_SIZE)
 
-        # 🔹 Save Markdown
-        markdown_path = os.path.join(job_dir, "output.md")
-        with open(markdown_path, "w", encoding="utf-8") as f:
-            f.write(result.document.export_to_markdown())
+        final_md = ""
 
-        # 🔹 Extract Tables
-        tables = result.document.tables
-        table_files = []
+        for chunk in chunks:
+            print(f"Processing: {chunk}")
 
-        for i, table in enumerate(tables):
-            table_path = os.path.join(tables_dir, f"table_{i}.md")
-            with open(table_path, "w", encoding="utf-8") as f:
-                f.write(table.export_to_markdown())
-            table_files.append(table_path)
+            md = process_chunk(chunk)
 
-        # 🔹 Extract Images
-        image_files = []
-        for i, image in enumerate(result.document.images):
-            image_path = os.path.join(images_dir, f"image_{i}.png")
-            image.save(image_path)
-            image_files.append(image_path)
+            if md:
+                final_md += md + "\n\n"
 
-        return JSONResponse({
+        final_path = os.path.join(job_dir, "final.md")
+
+        with open(final_path, "w", encoding="utf-8") as f:
+            f.write(final_md)
+
+        return {
             "job_id": job_id,
-            "markdown_file": markdown_path,
-            "tables_extracted": len(table_files),
-            "images_extracted": len(image_files),
-            "tables": table_files,
-            "images": image_files
-        })
+            "output": final_path,
+            "chunks": len(chunks)
+        }
 
     except Exception as e:
         return JSONResponse(status_code=500, content={"error": str(e)})
