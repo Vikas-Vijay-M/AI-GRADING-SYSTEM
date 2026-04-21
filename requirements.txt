@@ -1,0 +1,10 @@
+fastapi
+uvicorn 
+langchain 
+openai 
+pypdf 
+tiktoken
+langchain-community 
+langchain-openai
+python-multipart 
+docling
